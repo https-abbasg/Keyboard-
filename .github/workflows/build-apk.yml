@@ -1,6 +1,6 @@
 name: Build MYRA Keyboard debug APK
 
-on:
+on:h
   push:
     branches: [ main, master ]
   workflow_dispatch:
